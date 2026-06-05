@@ -1,0 +1,63 @@
+
+
+.form-control:disabled{
+    background-color: transparent;
+    opacity: 1;
+    border-color: transparent;
+    font-weight: bold;
+}
+
+.fullnamecontrol{
+    position: relative;
+
+    &::after{
+        content: '';
+        position: absolute;
+        background-color: red;
+        height: 15px;
+        width: 15px;
+        opacity: 1;
+        border-radius: 50%;
+        top: 11px;
+        left: -8px;
+    }
+}
+
+.fullnamecontrol.ischeck::after{
+    background-color: green;
+}
+
+mat-card {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+mat-card-title {
+  margin-bottom: 10px;
+}
+
+.form-control {
+  width: 100%;
+  font-size: 18px;
+}
+
+mat-card-content p {
+  margin: 5px 0;
+}
+
+mat-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.ischeck input {
+  color: green;
+  font-weight: bold;
+}
+mat-card {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
